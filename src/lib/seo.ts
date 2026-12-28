@@ -4,7 +4,7 @@
 import { SITE_URL } from "@/lib/site";
 import { LIST_BASE_PRICE_EUR } from "@/data/pricing-core";
 
-export const SITE_EMAIL = "hello@velorastudio.com";
+export const SITE_EMAIL = "hello@velorastudio.design";
 
 export const SEO_BRAND = "Velora Studio";
 
